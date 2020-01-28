@@ -1,20 +1,28 @@
-v1.1.0 (relaunch release)
-- Git (refurbished)
-- Ansible (new)
-- REST APIs (refurbished)
+## v1.1.0 - Feb 14, 2020
+- (new, 3 stages) Introduction to Git
+- (new, 4 stages) Ansible
+- (new, 3 stages) REST APIs
 
-v1.2.0 (March '20)
-- [New Cumulus/Ansible Lesson](https://github.com/nre-learning/nrelabs-curriculum/pull/290)
-- Extensions to Ansible lesson or perhaps new related lessons (see )
+## v1.2.0 - March 1, 2020
 
-v1.3.0 (April '20)
-- Free-Range Routing Lesson
+
+## v1.2.1 - March 15, 2020
+## v1.3.0 - April 1, 2020
+## v1.3.1 - April 15, 2020
+## v1.4.0 - May 1, 2020
+## v1.4.1 - May 15, 2020
+## v1.5.0 - June 1, 2020
+## v1.5.1 - June 15, 2020
+
+
+
+- Introduction to TSDB for Network Monitoring
+- CI/CD for networking (Jenkins and Gerrit? Or maybe gitlab again)
 - Security Lessons
 
-v1.4.0 (May '20)
-- Introduction to TSDB for Network Monitoring
+## v1.2.1 (April '20)
+- Free-Range Routing Lesson
+- [New Cumulus/Ansible Lesson](https://github.com/nre-learning/nrelabs-curriculum/pull/290)
+- Extensions to Ansible lesson or perhaps new related lessons (see )
 - JET
 - OpenConfig
-
-v1.5.0 (June '20)
-- CI/CD for networking (Jenkins and Gerrit? Or maybe gitlab again)
