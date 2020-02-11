@@ -1,6 +1,6 @@
 This is NOT meant to be a complete picture of everything that can/will happen in the curriculum. It's meant to provide a baseline. If you want to contribute content that doesn't fit into this, that's okay, and you can do that any time you want.
 
-## v1.1.0 - Feb 14, 2020
+## v1.1.0 - Feb 10, 2020
 
 - (new, 2 stages) Introduction to Git
 - (new, 4 stages) Ansible
