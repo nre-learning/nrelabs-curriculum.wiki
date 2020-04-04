@@ -28,12 +28,17 @@ This is NOT meant to be a complete picture of everything that can/will happen in
 - Lesson 19 (REST APIs) - Programming Network Devices with REST
 
 
-# Loose Ideas To Place
+Lessons that have already been started (or in some cases are almost finished). Prioritize these.
+
+- linux-basics (published but needs severely updated)
+- cumulus-linux
+- free-range-routing
+- JET (5 stages!!)
+- OpenConfig (4 stages!!!)
+- Python introduction
+- Pentesting
+- netbox
+
+New Lesson Ideas:
 - Introduction to TSDB for Network Monitoring
 - CI/CD for networking (Jenkins and Gerrit? Or maybe gitlab again)
-- Security Lessons
-- Free-Range Routing Lesson
-- [New Cumulus/Ansible Lesson](https://github.com/nre-learning/nrelabs-curriculum/pull/290)
-- Extensions to Ansible lesson or perhaps new related lessons (see )
-- JET
-- OpenConfig
